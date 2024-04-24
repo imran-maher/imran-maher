@@ -1,9 +1,25 @@
-- 👋 Hi, I am Muhammad Imran, I am Flutter Developer
-- 👀 I’m interested in Mobile App Development Using Flutter Framework 
-- 💞️ If You need a developer who develope a good looking and best mobile app for you then you can contact me 
-- 📫 You can Contact me using my Email maherimran034@gmail.com or you can Whatsapp +923016557355
+# Muhammad Imran - Mobile Application Developer & UI/UX Designer
 
-<!---
-imran-maher/imran-maher is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## About Me
+
+Hello! I'm Muhammad Imran, a passionate Mobile Application Developer with a background in BS Computer Science. I specialize in Android Native Development using Kotlin and Java, as well as Cross-Platform Development with Flutter. Additionally, I have expertise in UI/UX design, making sure that the apps I develop are not only functional but also aesthetically pleasing.
+
+## Skills
+
+- **Programming Languages:** Kotlin, Java, Dart, JavaScript
+- **Web Technologies:** HTML, CSS
+- **Frameworks:** Flutter
+- **Design Tools:** Adobe XD, Figma
+- **Version Control:** Git
+
+
+
+## Get in Touch
+
+- GitHub: [github.com/yourusername](https://github.com/imran-maher)
+- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/muhammad-imran-a3468815a)
+- Email: maherimran034@gmail.com
+
+Feel free to reach out if you'd like to collaborate on any projects or just chat about technology!
+
+
