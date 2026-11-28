@@ -58,12 +58,14 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 
 ## Featured work
 
+🔨 **Currently building:** [DocLens AI](https://doclensai.app), a free, private document scanner with on-device AI.
+
 | Project | What it is | Stack |
 |---|---|---|
-| **[DocLens AI](https://doclensai.app)** | A free, private document scanner with on-device AI. Coming soon. | Mobile, on-device AI |
-| **Venticool** | ESP32 thermal-control system: reads DS18B20 temperature sensors, registers devices and syncs readings to Firebase | ESP32, C++, PlatformIO, Firebase |
-| **Venticool Dashboard** | Browser dashboard that streams live JSON telemetry from the controller over the Web Serial API and shows fan speeds and temperature zones | HTML5, JavaScript, Web Serial API |
-| **Fridge Cooling System** | ESP8266 (NodeMCU) fan controller with PWM speed control, tachometer feedback and a built-in web interface over Wi-Fi | ESP8266, C++, PlatformIO |
+| **[Doc Extractor AI](https://github.com/imran-maher/doc-extractor-ai)** | API that turns invoices and receipts (PDF or text) into validated JSON. The LLM output is cross-checked so totals always add up. | Python, FastAPI, PydanticAI, pytest |
+| **[Venticool](https://github.com/imran-maher/Venticool)** | ESP32 thermal-control firmware: self-registers devices in Firebase and monitors a bus of DS18B20 temperature sensors | ESP32, C++, PlatformIO, Firebase |
+| **[Venticool Dashboard](https://github.com/imran-maher/venticool-web-dashboard)** | Browser dashboard that streams live JSON telemetry from the controller over the Web Serial API | HTML5, JavaScript, Web Serial API |
+| **Fridge Cooling System** | ESP8266 (NodeMCU) PWM fan controller with an automatic duty cycle and a built-in web control page | ESP8266, C++, PlatformIO |
 | **[Developer Options Shortcut](https://github.com/imran-maher/Developer-Option)** | One-tap Android utility that opens the Developer Options screen | Java, Android |
 
 More projects and case studies are on **[imranmaher.com](https://imranmaher.com)**.
