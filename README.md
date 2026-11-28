@@ -68,13 +68,6 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 
 More projects and case studies are on **[imranmaher.com](https://imranmaher.com)**.
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imran-maher&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imran-maher&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
 ## Let's work together
 
 I'm open to freelance projects in **AI agents & LLM backends**, **Android / cross-platform apps**, **React front ends** and **IoT / smart-home systems**.
