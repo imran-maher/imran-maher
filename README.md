@@ -1,25 +1,31 @@
-# Muhammad Imran - Mobile Application Developer & UI/UX Designer
+# Hi, I'm Muhammad Imran 👋
 
-## About Me
+**Senior Software Engineer · Android & Kotlin Multiplatform · Python & AI backends · IoT**
 
-Hello! I'm Muhammad Imran, a passionate Mobile Application Developer with a background in BS Computer Science. I specialize in Android Native Development using Kotlin and Java, as well as Cross-Platform Development with Flutter. Additionally, I have expertise in UI/UX design, making sure that the apps I develop are not only functional but also aesthetically pleasing.
+I've been building software at **Averlynx** since 2021. I started as an Android developer, became a senior Android engineer within six months, then moved into web development and Python backends. Since 2026 I've been working on AI products.
 
-## Skills
+Outside of mobile and web, I build connected hardware: ESP32 and Arduino devices, smart-home controllers, and the apps and dashboards that drive them.
 
-- **Programming Languages:** Kotlin, Java, Dart, JavaScript
-- **Web Technologies:** HTML, CSS
-- **Frameworks:** Flutter
-- **Design Tools:** Adobe XD, Figma
-- **Version Control:** Git
+## What I work with
 
+| Area | Tools |
+|---|---|
+| **Mobile** | Kotlin, Java, Jetpack Compose, Kotlin Multiplatform, Flutter (Dart) |
+| **Web** | React, JavaScript / TypeScript, HTML, CSS |
+| **Backend & AI** | Python, FastAPI, REST APIs, LLM integration |
+| **IoT** | ESP32, Arduino, smart-home devices, device-to-app communication |
+| **Design & tools** | Figma, Adobe XD, Git |
 
+## What I build
 
-## Get in Touch
+- **Native Android & cross-platform apps**: from idea to Play Store, with clean architecture and polished UI
+- **AI-powered products**: Python backends that connect LLMs to real documents, data and workflows
+- **Smart-home & IoT systems**: firmware on ESP32/Arduino, plus the mobile app and web dashboard to control it
+- **Web dashboards**: React front ends for monitoring and managing devices and data
 
-- GitHub: [github.com/yourusername](https://github.com/imran-maher)
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/muhammad-imran-a3468815a)
-- Email: maherimran034@gmail.com
+## Get in touch
 
-Feel free to reach out if you'd like to collaborate on any projects or just chat about technology!
+- 💼 LinkedIn: [muhammad-imran-a3468815a](https://linkedin.com/in/muhammad-imran-a3468815a)
+- ✉️ Email: [maherimran034@gmail.com](mailto:maherimran034@gmail.com)
 
-
+Open to freelance work and collaborations on mobile, AI and IoT projects.
