@@ -25,7 +25,7 @@ Outside of mobile and web, I build connected hardware: ESP32 and Arduino devices
 
 ## Get in touch
 
-- 🌐 Portfolio: [portfolio-nine-navy-38.vercel.app](https://portfolio-nine-navy-38.vercel.app)
+- 🌐 Portfolio: [imranmaher.com](https://imranmaher.com)
 - 🟢 Upwork: [Hire me on Upwork](https://www.upwork.com/freelancers/~01f8c000c5fa9dc3a2)
 - 💼 LinkedIn: [muhammad-imran-a3468815a](https://linkedin.com/in/muhammad-imran-a3468815a)
 - ✉️ Email: [maherimran034@gmail.com](mailto:maherimran034@gmail.com)
