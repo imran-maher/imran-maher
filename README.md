@@ -72,6 +72,11 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 - Manage App Store Deployment processes for diverse client projects, ensuring compliance with Swift-based iOS requirements and Android guidelines.
 - Optimize mobile app performance through systematic Unit Testing and debugging, maintaining a 99% client satisfaction rate on Upwork.
 
+### CAS · Bahawalpur, Pakistan · Jan 2019 – Dec 2019
+
+**Android Developer**
+- Mobile Application Development and Android
+
 ## Tech stack
 
 **AI & Backend**<br>
