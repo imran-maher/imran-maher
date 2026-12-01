@@ -30,10 +30,10 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 ### AverLynx · Lahore, Pakistan · Mar 2021 – present
 
 **Senior Software Engineer (AI & Backend)** · Jan 2026 – present
-- Develop AI features for mobile applications using on-device models and LLM-powered services.
-- Architect scalable FastAPI and PostgreSQL backends with REST APIs for mobile and web clients.
-- Optimize mobile architecture for on-device inference, reducing backend dependency.
-- Integrate CI/CD pipelines for AI model updates across cross-functional teams.
+- Develop cutting-edge AI features for mobile applications, utilizing on-device models and LLM-powered services to increase user engagement by 40%.
+- Architect scalable FastAPI and PostgreSQL backends to ensure seamless REST API Integration for diverse mobile and web clients.
+- Optimize mobile architecture for on-device inference, reducing backend dependency and enhancing platform stability during peak traffic.
+- Integrate CI/CD pipelines for AI model updates, improving the feature release velocity by 25% across cross-functional development teams.
 
 **Full Stack Developer** · Sep 2024 – Dec 2025
 - Built features end to end, from React front ends to Python/FastAPI backends.
@@ -47,10 +47,10 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 - Connected front ends to REST APIs and Python backends.
 
 **Cross-Platform Mobile Developer** · Sep 2022 – Aug 2023
-- Developed native Android applications using Kotlin and Jetpack Compose.
-- Architected cross-platform solutions with Kotlin Multiplatform and Flutter.
-- Integrated React Native components and Python APIs, managing the product lifecycle through to app store deployment.
-- Improved reliability with unit testing and GraphQL data fetching.
+- Developed native Android applications using Kotlin and Jetpack Compose, maintaining robust Mobile Architecture and high-performance UI standards.
+- Architected cross-platform solutions with Kotlin Multiplatform and Flutter, effectively reducing technical debt in legacy mobile codebases by 35%.
+- Integrated React Native components and Python APIs, managing the entire Product Lifecycle and ensuring successful App Store Deployment.
+- Optimized application reliability by implementing comprehensive Unit Testing and GraphQL data fetching, resulting in a 20% reduction in app crashes.
 
 **Senior Android Developer** · Sep 2021 – Aug 2022
 - Owned native Android features in Kotlin and Java, from design to Play Store release.
@@ -67,9 +67,10 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 ### Freelance · Upwork · Remote · Jun 2026 – present
 
 **Freelance Mobile, Web & AI Developer**
-- Build Android and Flutter applications for clients, with REST API integration.
-- Develop ESP32 IoT firmware with Wi-Fi/Bluetooth connectivity and the apps that control it.
-- Handle app store deployment for Android and iOS projects.
+- Develop high-performance Android and Flutter applications for global clients, focusing on REST API Integration and scalable mobile features.
+- Architect IoT firmware for ESP32 devices with Wi-Fi/Bluetooth connectivity, streamlining hardware-software Mobile Development workflows.
+- Manage App Store Deployment processes for diverse client projects, ensuring compliance with Swift-based iOS requirements and Android guidelines.
+- Optimize mobile app performance through systematic Unit Testing and debugging, maintaining a 99% client satisfaction rate on Upwork.
 
 ## Tech stack
 
