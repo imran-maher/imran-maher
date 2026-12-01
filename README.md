@@ -17,23 +17,59 @@
 
 I build software end to end: AI-powered backends, mobile apps, web front ends, and the connected hardware they talk to.
 
-- 💼 **Senior Software Engineer (AI & Backend) at AverLynx.** I joined in March 2021 and have grown across the whole stack:
-
-  | Role at AverLynx | Dates |
-  |---|---|
-  | Senior Software Engineer (AI & Backend) | Jan 2026 – present |
-  | Full Stack Developer | Sep 2024 – Dec 2025 |
-  | Web App Developer | Sep 2023 – Aug 2024 |
-  | Cross-Platform Mobile Developer | Sep 2022 – Aug 2023 |
-  | Senior Android Developer | Sep 2021 – Aug 2022 |
-  | Junior Android Developer | Mar 2021 – Aug 2021 |
-
+- 💼 **Senior Software Engineer (AI & Backend) at AverLynx.** I joined in March 2021 and have grown from Android to cross-platform, web, full stack and AI (see [Experience](#experience)).
 - 🧑‍💻 **Freelance** mobile, web & AI developer on [Upwork](https://www.upwork.com/freelancers/~01f8c000c5fa9dc3a2) since June 2026
 - 🤖 **AI & backend:** LLM agents and integrations, structured data extraction with schema-validated outputs, and FastAPI services with PostgreSQL
 - 📱 **Mobile:** native Android in Kotlin, cross-platform apps with Kotlin Multiplatform and Flutter, and on-device AI with TensorFlow Lite
 - 🔌 **IoT:** ESP32 / ESP8266 / Arduino firmware with sensors, fan control and Wi-Fi/Bluetooth telemetry, plus the dashboards that control it
 - 🎓 BS Computer Science, Islamia University Bahawalpur
 - 🌍 Based in Pakistan · English & Urdu
+
+## Experience
+
+### AverLynx · Lahore, Pakistan · Mar 2021 – present
+
+**Senior Software Engineer (AI & Backend)** · Jan 2026 – present
+- Develop AI features for mobile applications using on-device models and LLM-powered services.
+- Architect scalable FastAPI and PostgreSQL backends with REST APIs for mobile and web clients.
+- Optimize mobile architecture for on-device inference, reducing backend dependency.
+- Integrate CI/CD pipelines for AI model updates across cross-functional teams.
+
+**Full Stack Developer** · Sep 2024 – Dec 2025
+- Built features end to end, from React front ends to Python/FastAPI backends.
+- Designed PostgreSQL schemas and REST APIs with SQLAlchemy, tested with pytest.
+- Connected web and mobile clients (Android, Flutter) to shared backend services.
+- Set up CI/CD and deployment for new features.
+
+**Web App Developer** · Sep 2023 – Aug 2024
+- Built responsive web applications with React and JavaScript.
+- Turned designs into reusable React components.
+- Connected front ends to REST APIs and Python backends.
+
+**Cross-Platform Mobile Developer** · Sep 2022 – Aug 2023
+- Developed native Android applications using Kotlin and Jetpack Compose.
+- Architected cross-platform solutions with Kotlin Multiplatform and Flutter.
+- Integrated React Native components and Python APIs, managing the product lifecycle through to app store deployment.
+- Improved reliability with unit testing and GraphQL data fetching.
+
+**Senior Android Developer** · Sep 2021 – Aug 2022
+- Owned native Android features in Kotlin and Java, from design to Play Store release.
+- Structured apps with MVVM and Jetpack libraries, with clean REST API integration.
+- Built WebView-based screens where apps needed to show web content.
+- Improved stability through unit testing and crash fixing.
+
+**Junior Android Developer** · Mar 2021 – Aug 2021
+- Built and maintained features for native Android apps in Kotlin and Java.
+- Implemented UI screens from designs and integrated REST APIs.
+- Fixed bugs and wrote unit tests as part of code reviews.
+- Promoted to Senior Android Developer after six months.
+
+### Freelance · Upwork · Remote · Jun 2026 – present
+
+**Freelance Mobile, Web & AI Developer**
+- Build Android and Flutter applications for clients, with REST API integration.
+- Develop ESP32 IoT firmware with Wi-Fi/Bluetooth connectivity and the apps that control it.
+- Handle app store deployment for Android and iOS projects.
 
 ## Tech stack
 
