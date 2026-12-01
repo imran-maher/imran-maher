@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Muhammad Imran 👋</h1>
 
 <p align="center">
-  <b>AI & Full-Stack Engineer</b> · Python & LLM backends · Android / Kotlin Multiplatform · Flutter · React · IoT
+  <b>Senior Software Engineer @ AverLynx</b> · Mobile, Web & AI · Kotlin Multiplatform · Flutter · React · Python/FastAPI · LLM apps
 </p>
 
 <p align="center">
@@ -17,7 +17,18 @@
 
 I build software end to end: AI-powered backends, mobile apps, web front ends, and the connected hardware they talk to.
 
-- 💼 **Senior Software Engineer at Averlynx** since 2021. I started on native Android, was promoted to senior within six months, then moved into web and Python backend work. Since 2026 I've been building applied AI products.
+- 💼 **Senior Software Engineer (AI & Backend) at AverLynx.** I joined in March 2021 and have grown across the whole stack:
+
+  | Role at AverLynx | Dates |
+  |---|---|
+  | Senior Software Engineer (AI & Backend) | Jan 2026 – present |
+  | Full Stack Developer | Sep 2024 – Dec 2025 |
+  | Web App Developer | Sep 2023 – Aug 2024 |
+  | Cross-Platform Mobile Developer | Sep 2022 – Aug 2023 |
+  | Senior Android Developer | Sep 2021 – Aug 2022 |
+  | Junior Android Developer | Mar 2021 – Aug 2021 |
+
+- 🧑‍💻 **Freelance** mobile, web & AI developer on [Upwork](https://www.upwork.com/freelancers/~01f8c000c5fa9dc3a2) since June 2026
 - 🤖 **AI & backend:** LLM agents and integrations, structured data extraction with schema-validated outputs, and FastAPI services with PostgreSQL
 - 📱 **Mobile:** native Android in Kotlin, cross-platform apps with Kotlin Multiplatform and Flutter, and on-device AI with TensorFlow Lite
 - 🔌 **IoT:** ESP32 / ESP8266 / Arduino firmware with sensors, fan control and Wi-Fi/Bluetooth telemetry, plus the dashboards that control it
@@ -58,7 +69,20 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 
 ## Featured work
 
-🔨 **Currently building:** [DocLens AI](https://doclensai.app), a free, private document scanner with on-device AI.
+### 🔨 Currently building: [DocLens AI](https://doclensai.app)
+
+A free, private Android document scanner with on-device AI. It straightens pages, cleans them up, reads the text and pulls out useful details, all on the phone, with no account, no cloud and no tracking. Built solo since March 2024.
+
+| Phase | Dates | Highlights |
+|---|---|---|
+| v1 · First scanner | Mar – May 2024 | CameraX multi-page capture, ML Kit text recognition, PDF export |
+| v2 · Compose rebuild + on-device AI | Jan – Mar 2025 | Jetpack Compose and Room, auto edge detection, OCR, AI smart naming, PDF tools, e-signatures |
+| Localisation | Nov 2025 – May 2026 | 16 translations including Urdu, Arabic (RTL), Hindi, Chinese and Japanese |
+| v3 · Custom vision + security | Mar 2026 – present | Own edge detection in plain Kotlin (no OpenCV), PDF editor, locked files, end-to-end encrypted backups |
+
+**Stack:** Kotlin · Jetpack Compose · CameraX · ML Kit · Room · Coroutines
+
+### Other projects
 
 | Project | What it is | Stack |
 |---|---|---|
