@@ -15,15 +15,38 @@
 
 ## About me
 
-I build software end to end: AI-powered backends, mobile apps, web front ends, and the connected hardware they talk to.
+I build products end to end, from the backend API to the app on the user's phone or browser. That covers mobile, web and AI, with 5+ years of shipping production software.
 
-- 💼 **Senior Software Engineer (AI & Backend) at AverLynx.** I joined in March 2021 and have grown from Android to cross-platform, web, full stack and AI (see [Experience](#experience)).
-- 🧑‍💻 **Freelance** mobile, web & AI developer on [Upwork](https://www.upwork.com/freelancers/~01f8c000c5fa9dc3a2) since June 2026
-- 🤖 **AI & backend:** LLM agents and integrations, structured data extraction with schema-validated outputs, and FastAPI services with PostgreSQL
-- 📱 **Mobile:** native Android in Kotlin, cross-platform apps with Kotlin Multiplatform and Flutter, and on-device AI with TensorFlow Lite
-- 🔌 **IoT:** ESP32 / ESP8266 / Arduino firmware with sensors, fan control and Wi-Fi/Bluetooth telemetry, plus the dashboards that control it
-- 🎓 BS Computer Science, Islamia University Bahawalpur
-- 🌍 Based in Pakistan · English & Urdu
+I started as a native Android developer at AverLynx in March 2021 and was promoted to senior within six months. I then moved into cross-platform mobile, web and full-stack work, and since 2026 I've been building AI-powered features as a Senior Software Engineer (AI & Backend). See [Experience](#experience).
+
+**🤖 AI & Backend**
+- AI agents and LLM integrations (PydanticAI, modern LLM APIs)
+- Structured data extraction with schema-validated JSON outputs
+- FastAPI REST APIs with async processing, auth, SQLAlchemy and PostgreSQL, tested with pytest
+- REST and GraphQL APIs, CI/CD
+
+**📱 Mobile**
+- Native Android in Kotlin and Jetpack Compose
+- Cross-platform apps with Kotlin Multiplatform, Flutter and React Native
+- On-device AI with TensorFlow Lite, plus backends that connect cleanly to mobile clients
+
+**🌐 Web**
+- React and JavaScript front ends connected to Python/FastAPI backends
+
+**🔌 IoT**
+- ESP32 and Arduino firmware connected to mobile apps, and smart home projects
+- ESP32 / ESP8266 / Arduino firmware with sensors, fan control and Wi-Fi/Bluetooth telemetry, plus the dashboards that control it
+
+I'm also building **[DocLens AI](https://doclensai.app)**, my own AI document scanner app.
+
+**🛠️ How I work**
+- Clear requirements and agreed scope before coding
+- Clean, modular and tested code that is easy to maintain
+- Regular progress updates and straightforward communication
+
+Open to remote roles and freelance projects ([Upwork](https://www.upwork.com/freelancers/~01f8c000c5fa9dc3a2), freelancing since June 2026). Send me your project goals and I'll reply with a suggested approach. Portfolio: [imranmaher.com](https://imranmaher.com)
+
+🌍 Based in Pakistan · English & Urdu
 
 ## Experience
 
@@ -77,6 +100,13 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 **Android Developer**
 - Mobile Application Development and Android
 
+## Education
+
+- **The Islamia University of Bahawalpur** · Bachelor's degree, BS Computer Science · 2016 – 2020
+- **The Islamia University of Bahawalpur** · Bachelor of Science, Computational Science · 2020
+- **Punjab Group of Colleges Muzaffargarh** · Intermediate, ICS · 2013 – 2015
+- **Govt School Mehmood Kot** · Matric, Science · 2011 – 2013
+
 ## Tech stack
 
 **AI & Backend**<br>
@@ -86,6 +116,8 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![LLMs / Generative AI](https://img.shields.io/badge/LLMs%20%2F%20Generative%20AI-412991?style=flat-square&logo=openai&logoColor=white)
 
 **Mobile**<br>
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
@@ -94,6 +126,12 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 ![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Kotlin Coroutines](https://img.shields.io/badge/Kotlin%20Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![WebView](https://img.shields.io/badge/WebView-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Mobile Architecture](https://img.shields.io/badge/Mobile%20Architecture-4285F4?style=flat-square&logo=android&logoColor=white)
 
 **Web**<br>
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -108,6 +146,9 @@ I build software end to end: AI-powered backends, mobile apps, web front ends, a
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Unit Testing](https://img.shields.io/badge/Unit%20Testing-6E9F18?style=flat-square&logo=testinglibrary&logoColor=white)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-FF61F6?style=flat-square&logo=figma&logoColor=white)
 
 ## Featured work
 
@@ -132,6 +173,8 @@ A free, private Android document scanner with on-device AI. It straightens pages
 | **[Venticool](https://github.com/imran-maher/Venticool)** | ESP32 thermal-control firmware: self-registers devices in Firebase and monitors a bus of DS18B20 temperature sensors | ESP32, C++, PlatformIO, Firebase |
 | **[Venticool Dashboard](https://github.com/imran-maher/venticool-web-dashboard)** | Browser dashboard that streams live JSON telemetry from the controller over the Web Serial API | HTML5, JavaScript, Web Serial API |
 | **Fridge Cooling System** | ESP8266 (NodeMCU) PWM fan controller with an automatic duty cycle and a built-in web control page | ESP8266, C++, PlatformIO |
+| **VOKAb** (Feb – Mar 2024) | A Flutter mobile app for Android and iOS to recall vocabulary and test vocabulary | Flutter, Dart, Android SDK, Git |
+| **Pet Paradise** (Jul – Sep 2023) | A Flutter mobile app for Android and iOS to sell and buy pets products and pets | Flutter, Dart, Android SDK, Git |
 | **[Developer Options Shortcut](https://github.com/imran-maher/Developer-Option)** | One-tap Android utility that opens the Developer Options screen | Java, Android |
 
 More projects and case studies are on **[imranmaher.com](https://imranmaher.com)**.
