@@ -102,7 +102,7 @@ Open to remote roles and freelance projects ([Upwork](https://www.upwork.com/fre
 
 ## Education
 
-- **The Islamia University of Bahawalpur** · Bachelor's degree, BS Computer Science · 2016 – 2020
+- **The Islamia University of Bahawalpur, Punjab, Pakistan** · Bachelor of Computer Science (BSCS) · 2016 – 2020
 - **The Islamia University of Bahawalpur** · Bachelor of Science, Computational Science · 2020
 - **Punjab Group of Colleges Muzaffargarh** · Intermediate, ICS · 2013 – 2015
 - **Govt School Mehmood Kot** · Matric, Science · 2011 – 2013
